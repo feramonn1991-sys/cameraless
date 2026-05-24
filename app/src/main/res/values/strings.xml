@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cameraless</string>
+
+    <!-- Header / status card -->
+    <string name="status_label">Состояние</string>
+    <string name="status_permission_granted">Готово к блокировке камеры</string>
+    <string name="status_permission_needed">Нужно разрешение на камеру</string>
+    <string name="status_admin_active">Активирован — блокировка доступна</string>
+    <string name="status_admin_inactive">Не активирован</string>
+
+    <!-- Camera switch card -->
+    <string name="camera_block_label">Блокировка камеры</string>
+    <string name="camera_block_hint">Когда включено, приложение удерживает все камеры открытыми, не давая другим приложениям получить к ним доступ. Работает на Android 13 и новее без прав администратора.</string>
+    <string name="camera_state_active">Камера доступна приложениям</string>
+    <string name="camera_state_blocked">Камера заблокирована</string>
+
+    <!-- Buttons -->
+    <string name="enable_admin">Активировать администратора</string>
+    <string name="open_security_settings">Открыть настройки безопасности</string>
+    <string name="open_app_settings">Открыть настройки приложения</string>
+
+    <!-- About card -->
+    <string name="about_title">О приложении</string>
+    <string name="about_body">Блокирует камеры устройства, удерживая их через системный API Camera2. Совместимо с Android 7–16. Постоянное уведомление обязательно для работы сервиса.</string>
+    <string name="version_format">v%1$s · API %2$d</string>
+
+    <!-- Device admin (legacy, kept for compatibility) -->
+    <string name="admin_label">Cameraless Camera Block</string>
+    <string name="admin_description">Позволяет блокировать встроенные камеры устройства для защиты от слежки.</string>
+    <string name="admin_explanation">Для блокировки камеры приложению нужны права администратора устройства.</string>
+    <string name="admin_disable_warning">После отключения камера снова станет доступной приложениям.</string>
+    <string name="admin_enabled">Администратор активирован</string>
+    <string name="admin_disabled">Администратор отключён</string>
+
+    <!-- Foreground service notification -->
+    <string name="notif_channel">Блокировка камеры</string>
+    <string name="notif_channel_desc">Уведомление работает, пока камера заблокирована.</string>
+    <string name="notif_title">Камера заблокирована</string>
+    <string name="notif_text">Cameraless удерживает камеры устройства. Нажмите, чтобы отключить.</string>
+    <string name="notif_stop">Остановить</string>
+</resources>
