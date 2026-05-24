@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+captures/
+
+# Generated
+gen/
+release/
+
+# OS
+.DS_Store
+Thumbs.db
